@@ -99,7 +99,7 @@ body{font-family:Georgia,'Times New Roman',serif;font-size:11px;line-height:1.48
 .about-identity h1{font-size:21px}
 .category-intro{font:11px/1.5 Georgia,serif}
 .wip-page .wip-label{font-size:10px}
-.nav-tabs{grid-template-columns:repeat(5,minmax(0,1fr))}
+.nav-tabs{grid-template-columns:repeat(4,minmax(0,1fr))}
 .nav-tabs a{font:11px/24px Georgia,serif}
 .masthead-note{font-size:11px!important;line-height:1.7!important;left:190px;max-width:calc(100% - 420px);letter-spacing:.1em}
 .ascii{font-size:13px!important;line-height:1.05!important}
